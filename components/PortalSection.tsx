@@ -50,11 +50,16 @@ export function PortalSection({
           <motion.button
             type="button"
             onClick={() => onOpenImage(image)}
-            className="image-shell absolute inset-x-[7%] top-[9%] h-[74%] rounded-[8px] shadow-glow"
+            className="image-shell absolute inset-x-[9%] top-[13%] h-[66%] rounded-[22px] opacity-55 shadow-glow saturate-[.85] transition hover:opacity-80"
             style={{ scale: imageScale }}
-            whileHover={{ scale: 1.03 }}
+            whileHover={{ scale: 1.01 }}
           >
-            <img src={image.src} alt={image.title} />
+            <img
+              src={image.src}
+              alt={image.title}
+              style={{ objectPosition: image.objectPosition ?? "center center" }}
+            />
+            <div className="absolute inset-0 bg-black/25" />
           </motion.button>
           <motion.div
             className="absolute bottom-[8%] left-[10%] top-[3%] w-[42%] rounded-l-[16px] border border-electric/20 bg-black/78 shadow-[0_0_80px_rgba(94,235,255,.16)] backdrop-blur"

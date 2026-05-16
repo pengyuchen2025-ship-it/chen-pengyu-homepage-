@@ -78,10 +78,10 @@ export function ExperiencePage() {
         <ChatSection />
         <ProjectGallery onOpenImage={setSelectedImage} />
         <OfflineEvent onOpenImage={setSelectedImage} />
-        <DigitalForest onOpenImage={setSelectedImage} />
+        <DigitalForest />
         <ImageContestWall onOpenImage={setSelectedImage} />
         <ManifestoSection />
-        <Ending onOpenImage={setSelectedImage} />
+        <Ending />
       </main>
       <ImageModal image={selectedImage} onClose={() => setSelectedImage(null)} />
     </div>

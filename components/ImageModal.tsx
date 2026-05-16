@@ -50,7 +50,10 @@ export function ImageModal({ image, onClose }: Props) {
               <img
                 src={image.src}
                 alt={image.title}
-                className={image.rotate ? "rotate-90 scale-[1.35]" : ""}
+                style={{
+                  objectPosition: image.objectPosition ?? "center center",
+                  transform: image.rotate ? `rotate(${image.rotate}deg)` : undefined
+                }}
               />
             </div>
             <div className="mt-4 flex flex-wrap items-end justify-between gap-4">

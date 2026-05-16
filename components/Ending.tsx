@@ -1,17 +1,10 @@
 "use client";
 
 import { ArrowUpRight, Sparkles } from "lucide-react";
-import { motion } from "framer-motion";
 import { PromptGenerator } from "@/components/PromptGenerator";
 import { Reveal } from "@/components/Reveal";
-import { images, type JourneyImage } from "@/data/images";
 
-export function Ending({
-  onOpenImage
-}: {
-  onOpenImage: (image: JourneyImage) => void;
-}) {
-  const archive = images.slice(0, 8);
+export function Ending() {
   const jumpTo = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
   };
@@ -51,25 +44,6 @@ export function Ending({
             生成我的第一条 Prompt
           </button>
         </div>
-
-        <motion.div
-          className="mt-20 grid grid-cols-4 gap-3 md:grid-cols-8"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-        >
-          {archive.map((image, index) => (
-            <button
-              key={image.id}
-              onClick={() => onOpenImage(image)}
-              className={`image-shell h-32 rounded-[8px] opacity-80 transition hover:opacity-100 ${
-                index % 2 ? "translate-y-5" : ""
-              }`}
-            >
-              <img src={image.src} alt={image.title} className={image.rotate ? "rotate-90 scale-[1.4]" : ""} />
-            </button>
-          ))}
-        </motion.div>
 
         <div id="prompt-generator" className="mx-auto mt-24 max-w-3xl">
           <PromptGenerator />

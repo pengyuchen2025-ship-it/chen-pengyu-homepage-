@@ -21,7 +21,10 @@ export type JourneyImage = {
     | "archive";
   description: string;
   aspect?: "wide" | "tall" | "square";
-  rotate?: boolean;
+  orientation?: "portrait" | "landscape" | "square";
+  position?: "left" | "center" | "right";
+  rotate?: number;
+  objectPosition?: string;
   featured?: boolean;
 };
 
@@ -34,6 +37,8 @@ export const images: JourneyImage[] = [
     section: "deepseek",
     description: "最早打开的那扇门：提问、解释、陪伴和学习计划。",
     aspect: "wide",
+    orientation: "landscape",
+    objectPosition: "center center",
     featured: true
   },
   {
@@ -44,6 +49,8 @@ export const images: JourneyImage[] = [
     section: "projects",
     description: "把奥斯卡电影数据和 AI 推荐逻辑结合，做成可浏览的观影页面。",
     aspect: "wide",
+    orientation: "landscape",
+    objectPosition: "center center",
     featured: true
   },
   {
@@ -53,7 +60,9 @@ export const images: JourneyImage[] = [
     category: "project",
     section: "projects",
     description: "一次关于电影资料、数据导航和视觉风格的网页实验。",
-    aspect: "wide"
+    aspect: "wide",
+    orientation: "landscape",
+    objectPosition: "center center"
   },
   {
     id: "april-fools",
@@ -62,7 +71,9 @@ export const images: JourneyImage[] = [
     category: "project",
     section: "projects",
     description: "从节日脑洞开始，把一个玩笑做成可点击、可体验的小产品。",
-    aspect: "tall"
+    aspect: "tall",
+    orientation: "portrait",
+    objectPosition: "center top"
   },
   {
     id: "personal-site",
@@ -72,6 +83,8 @@ export const images: JourneyImage[] = [
     section: "projects",
     description: "用网页重新组织自我介绍，把个人经历变成可访问的界面。",
     aspect: "wide",
+    orientation: "landscape",
+    objectPosition: "center top",
     featured: true
   },
   {
@@ -82,6 +95,8 @@ export const images: JourneyImage[] = [
     section: "offline",
     description: "现场看到更年轻的创作者把 AI 用在真实产品里。",
     aspect: "wide",
+    orientation: "landscape",
+    objectPosition: "center 62%",
     featured: true
   },
   {
@@ -92,7 +107,9 @@ export const images: JourneyImage[] = [
     section: "offline",
     description: "关于表达、产品和开发门槛降低的一次现场记忆。",
     aspect: "wide",
-    rotate: true
+    orientation: "landscape",
+    objectPosition: "center 72%",
+    rotate: 0
   },
   {
     id: "ai-art-vogue",
@@ -101,7 +118,9 @@ export const images: JourneyImage[] = [
     category: "ai-art",
     section: "contest",
     description: "杂志封面感的人像实验，来自 AI 生图阶段的视觉记录。",
-    aspect: "tall"
+    aspect: "tall",
+    orientation: "portrait",
+    objectPosition: "center center"
   },
   {
     id: "ai-art-shadow",
@@ -110,7 +129,9 @@ export const images: JourneyImage[] = [
     category: "ai-art",
     section: "contest",
     description: "黑白光影与分层构图，像一次关于身份的视觉练习。",
-    aspect: "tall"
+    aspect: "tall",
+    orientation: "portrait",
+    objectPosition: "center center"
   },
   {
     id: "ai-art-blue-poster",
@@ -120,6 +141,8 @@ export const images: JourneyImage[] = [
     section: "contest",
     description: "蓝色电影海报质感，冷调、强光影、未来感。",
     aspect: "square",
+    orientation: "square",
+    objectPosition: "center center",
     featured: true
   },
   {
@@ -129,7 +152,9 @@ export const images: JourneyImage[] = [
     category: "ai-art",
     section: "contest",
     description: "街头海报式视觉，复古纸张与城市人物气质。",
-    aspect: "wide"
+    aspect: "wide",
+    orientation: "landscape",
+    objectPosition: "center center"
   },
   {
     id: "ai-art-night-portrait",
@@ -138,7 +163,9 @@ export const images: JourneyImage[] = [
     category: "ai-art",
     section: "contest",
     description: "夜色电影人像，带有霓虹反射和纪录片氛围。",
-    aspect: "tall"
+    aspect: "tall",
+    orientation: "portrait",
+    objectPosition: "center center"
   },
   {
     id: "ai-art-coat-portrait",
@@ -147,7 +174,9 @@ export const images: JourneyImage[] = [
     category: "ai-art",
     section: "contest",
     description: "暖色人像创作，像一帧来自虚构电影的剧照。",
-    aspect: "tall"
+    aspect: "tall",
+    orientation: "portrait",
+    objectPosition: "center center"
   },
   {
     id: "ai-art-red-receipt",
@@ -156,7 +185,9 @@ export const images: JourneyImage[] = [
     category: "ai-art",
     section: "contest",
     description: "红色概念人像，用收据、遮挡和情绪制造叙事感。",
-    aspect: "tall"
+    aspect: "tall",
+    orientation: "portrait",
+    objectPosition: "center center"
   },
   {
     id: "ai-art-quiet-heat",
@@ -165,7 +196,9 @@ export const images: JourneyImage[] = [
     category: "ai-art",
     section: "contest",
     description: "平面设计感的海报实验，黑白与橙色构成强对比。",
-    aspect: "tall"
+    aspect: "tall",
+    orientation: "portrait",
+    objectPosition: "center center"
   },
   {
     id: "ai-art-yellow-cover",
@@ -174,7 +207,9 @@ export const images: JourneyImage[] = [
     category: "ai-art",
     section: "contest",
     description: "黄黑封面实验，强调出版物质感和人物轮廓。",
-    aspect: "tall"
+    aspect: "tall",
+    orientation: "portrait",
+    objectPosition: "center center"
   }
 ];
 

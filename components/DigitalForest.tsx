@@ -2,7 +2,8 @@
 
 import { motion } from "framer-motion";
 import { forestNodes } from "@/data/chapters";
-import { images, type JourneyImage } from "@/data/images";
+import { images } from "@/data/images";
+import { ImageFrame } from "@/components/ImageFrame";
 import { Reveal } from "@/components/Reveal";
 
 const positions = [
@@ -17,18 +18,16 @@ const positions = [
   [81, 78]
 ];
 
-export function DigitalForest({
-  onOpenImage
-}: {
-  onOpenImage: (image: JourneyImage) => void;
-}) {
-  const wall = images.filter((image) => image.featured).slice(0, 4);
+export function DigitalForest() {
+  const fragments = images
+    .filter((image) => image.section === "contest" || image.section === "projects")
+    .slice(2, 4);
 
   return (
     <section id="forest" className="section-pad relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_42%,rgba(74,222,128,.16),transparent_46%)]" />
       <div className="section-ghost left-[-5vw] top-[9%] text-moss/10">FOREST</div>
-      <div className="relative mx-auto max-w-7xl">
+      <div className="relative mx-auto max-w-7xl xl:pl-20">
         <Reveal>
           <div className="max-w-4xl">
             <div className="eyebrow text-moss/85">Digital Forest</div>
@@ -43,8 +42,22 @@ export function DigitalForest({
           </div>
         </Reveal>
 
-        <div className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-[1.25fr_0.75fr]">
-          <div className="glass relative h-[640px] overflow-hidden rounded-[8px]">
+        <div className="mt-16">
+          <div className="glass relative h-[680px] overflow-hidden rounded-[22px]">
+            {fragments.map((image, index) => (
+              <motion.div
+                key={image.id}
+                className={`absolute hidden w-[260px] lg:block ${
+                  index === 0 ? "right-10 top-10" : "bottom-10 left-10"
+                }`}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 0.18, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.2 + index * 0.12 }}
+              >
+                <ImageFrame image={image} className="blur-[2px]" muted />
+              </motion.div>
+            ))}
             <svg className="absolute inset-0 h-full w-full opacity-40" viewBox="0 0 100 100">
               {positions.slice(1).map(([x, y], index) => (
                 <line
@@ -72,18 +85,6 @@ export function DigitalForest({
                   {node}
                 </div>
               </motion.div>
-            ))}
-          </div>
-          <div className="grid grid-cols-2 gap-4">
-            {wall.map((image, index) => (
-              <motion.button
-                key={image.id}
-                onClick={() => onOpenImage(image)}
-                className={`image-shell rounded-[8px] ${index % 2 ? "translate-y-10" : ""}`}
-                whileHover={{ scale: 1.04, y: -6 }}
-              >
-                <img src={image.src} alt={image.title} />
-              </motion.button>
             ))}
           </div>
         </div>

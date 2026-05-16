@@ -49,7 +49,11 @@ export function ProjectGallery({
                 whileHover={{ y: -10 }}
               >
                 <div className={`image-shell ${wide ? "h-[360px]" : "h-[560px]"} border-0`}>
-                  <img src={project.image.src} alt={project.title} />
+                  <img
+                    src={project.image.src}
+                    alt={project.title}
+                    style={{ objectPosition: project.image.objectPosition ?? "center center" }}
+                  />
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/28 to-transparent opacity-70" />
                 <div className="absolute inset-x-0 bottom-0 p-6">
