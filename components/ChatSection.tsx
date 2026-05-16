@@ -14,8 +14,9 @@ const messages = [
 
 export function ChatSection() {
   return (
-    <section id="friend" className="section-pad relative">
+    <section id="friend" className="section-pad relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_74%_62%,rgba(94,235,255,.11),transparent_35%)]" />
+      <div className="section-ghost left-[8vw] top-[10%]">FRIEND</div>
       <div className="relative mx-auto grid max-w-7xl grid-cols-1 gap-14 lg:grid-cols-[0.9fr_1.1fr]">
         <Reveal>
           <div className="sticky top-28">
@@ -23,10 +24,10 @@ export function ChatSection() {
             <h2 className="display-title mt-5 text-[clamp(46px,7vw,108px)]">
               从提问，
               <br />
-              到被理解。
+              到<span className="impact-word">被理解</span>。
             </h2>
-            <p className="mt-7 max-w-xl text-lg leading-8 text-white/62">
-              我和 AI 聊得越多，它越熟悉我，我也在一次次对话里更理解自己。
+            <p className="body-copy mt-7 max-w-xl">
+              它不是替我决定。它只是把我脑子里模糊的东西，照亮一点。
             </p>
           </div>
         </Reveal>

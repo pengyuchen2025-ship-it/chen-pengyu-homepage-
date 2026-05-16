@@ -1,6 +1,6 @@
 export const identities = [
   { id: "hero", label: "旁观者", range: ["hero", "deepseek"] },
-  { id: "gaokao", label: "使用者", range: ["gaokao", "galaxy"] },
+  { id: "galaxy", label: "使用者", range: ["galaxy"] },
   { id: "friend", label: "朋友", range: ["friend"] },
   { id: "creation", label: "创作者", range: ["creation"] },
   { id: "offline", label: "参与者", range: ["offline", "forest", "contest"] },
@@ -9,7 +9,6 @@ export const identities = [
 
 export const chapters = [
   { id: "deepseek", title: "DeepSeek", label: "第一扇门" },
-  { id: "gaokao", title: "高考", label: "第一次真正帮到我" },
   { id: "galaxy", title: "模型星图", label: "更大的 AI 世界" },
   { id: "friend", title: "AI 朋友", label: "从提问到被理解" },
   { id: "creation", title: "AI 创作", label: "从聊天到创造" },
@@ -30,15 +29,6 @@ export const modelNodes = [
   { name: "Codex", note: "从想法走向代码", color: "#67E8F9" },
   { name: "Claude Code", note: "和 AI 一起搭建网页", color: "#FCA5A5" },
   { name: "扣子", note: "开始做 AI 应用和工作流", color: "#86EFAC" }
-];
-
-export const gaokaoCards = [
-  { title: "知识点解释", text: "把一段看不懂的概念拆到我能理解。" },
-  { title: "错题分析", text: "不是只给答案，而是把错误路径照亮。" },
-  { title: "作文素材", text: "帮我整理观点、例子和表达方式。" },
-  { title: "复习计划", text: "把焦虑变成今天能做的一小步。" },
-  { title: "情绪支持", text: "在紧张的时候，给我一个能继续的理由。" },
-  { title: "临考建议", text: "提醒我稳住节奏，而不是追求完美。" }
 ];
 
 export const forestNodes = [

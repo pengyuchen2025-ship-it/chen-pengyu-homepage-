@@ -44,7 +44,8 @@ export function PromptGenerator() {
           <WandSparkles size={18} />
         </div>
         <div>
-          <div className="font-semibold">Prompt 进化器</div>
+          <div className="eyebrow text-white/62">Prompt Evolver</div>
+          <div className="mt-1 text-xl font-black">Prompt 进化器</div>
           <div className="text-sm text-white/45">把一句想法变成第一版行动提示词</div>
         </div>
       </div>
@@ -57,7 +58,7 @@ export function PromptGenerator() {
         />
         <button
           onClick={() => setGenerated(true)}
-          className="min-h-12 rounded-[8px] bg-white px-5 font-semibold text-black transition hover:scale-[1.02]"
+          className="ghost-button min-h-12 rounded-[8px]"
         >
           生成 Prompt
         </button>

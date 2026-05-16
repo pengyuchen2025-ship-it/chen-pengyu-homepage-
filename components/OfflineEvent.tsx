@@ -19,6 +19,7 @@ export function OfflineEvent({
   return (
     <section id="offline" className="section-pad relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_68%_20%,rgba(245,158,11,.13),transparent_36%)]" />
+      <div className="section-ghost right-[-7vw] top-[8%]">SERVE</div>
       <div className="relative mx-auto max-w-7xl">
         <Reveal>
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1fr_0.9fr]">
@@ -27,11 +28,11 @@ export function OfflineEvent({
               <h2 className="display-title mt-5 text-[clamp(44px,7vw,108px)]">
                 我第一次看见，
                 <br />
-                想法可以服务别人。
+                想法可以<span className="impact-word">服务别人</span>。
               </h2>
             </div>
-            <p className="self-end text-lg leading-8 text-white/62">
-              在那里，我看到很多 10 后把自己的想法和 AI 结合，做出了真正可以服务大众的产品。
+            <p className="body-copy self-end">
+              那些作品不只是展示。它们开始靠近真实的人，真实的问题。
             </p>
           </div>
         </Reveal>
@@ -58,7 +59,7 @@ export function OfflineEvent({
             </motion.button>
             {products.map(([title, text]) => (
               <div key={title} className="glass rounded-[8px] p-6">
-                <div className="font-mono text-xs uppercase tracking-[0.18em] text-ember/80">
+                <div className="font-mono text-xs uppercase text-ember/80">
                   Exhibit Label
                 </div>
                 <h3 className="mt-4 text-2xl font-semibold">{title}</h3>

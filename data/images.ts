@@ -14,7 +14,6 @@ export type JourneyImage = {
   category: ImageCategory;
   section:
     | "deepseek"
-    | "gaokao"
     | "projects"
     | "offline"
     | "forest"

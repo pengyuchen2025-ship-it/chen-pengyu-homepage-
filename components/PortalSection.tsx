@@ -30,6 +30,7 @@ export function PortalSection({
   return (
     <section id="deepseek" ref={ref} className="section-pad relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_38%,rgba(45,212,191,.16),transparent_36%)]" />
+      <div className="section-ghost -left-[2vw] top-[8%]">DEEPSEEK</div>
       <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-16 lg:grid-cols-[0.88fr_1.12fr]">
         <Reveal>
           <div>
@@ -37,11 +38,10 @@ export function PortalSection({
             <h2 className="display-title mt-5 text-[clamp(44px,6vw,98px)]">
               第一扇门，
               <br />
-              是 DeepSeek 打开的。
+              是 <span className="impact-word">DeepSeek</span> 打开的。
             </h2>
-            <p className="mt-7 max-w-xl text-lg leading-8 text-white/62">
-              那时我还没有真正理解什么叫大模型，也不知道 AI 会怎样改变我的生活。
-              我只是发现，原来真的有一个东西，可以不厌其烦地回答我的问题。
+            <p className="body-copy mt-7 max-w-xl">
+              那时我还不懂大模型。只是发现，真的有一个东西，可以不厌其烦地回答我的问题。
             </p>
           </div>
         </Reveal>

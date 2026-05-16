@@ -8,6 +8,7 @@ export function ModelGalaxy() {
   return (
     <section id="galaxy" className="section-pad relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_64%_30%,rgba(139,92,246,.2),transparent_42%)]" />
+      <div className="section-ghost right-[-6vw] top-[9%]">GALAXY</div>
       <div className="relative mx-auto max-w-7xl">
         <Reveal>
           <div className="max-w-4xl">
@@ -15,7 +16,7 @@ export function ModelGalaxy() {
             <h2 className="display-title mt-5 text-[clamp(46px,7vw,112px)]">
               后来我才知道，
               <br />
-              DeepSeek 只是入口。
+              DeepSeek 只是<span className="impact-word">入口</span>。
             </h2>
           </div>
         </Reveal>

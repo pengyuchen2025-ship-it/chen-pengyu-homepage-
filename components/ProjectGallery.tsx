@@ -14,14 +14,16 @@ export function ProjectGallery({
   return (
     <section id="creation" className="section-pad relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_18%,rgba(94,235,255,.14),transparent_32%),radial-gradient(circle_at_74%_60%,rgba(245,158,11,.1),transparent_32%)]" />
+      <div className="section-ghost left-[-3vw] top-[6%]">CREATE</div>
       <div className="relative mx-auto max-w-7xl">
         <Reveal>
           <div className="max-w-5xl">
             <div className="eyebrow">From Chat To Creation</div>
             <h2 className="display-title mt-5 text-[clamp(44px,7vw,112px)]">
-              有一天，我不只是在问 AI。
+              有一天，
               <br />
-              我开始和 AI 一起做东西。
+              我开始和 AI 一起
+              <span className="impact-word">做东西</span>。
             </h2>
           </div>
         </Reveal>
@@ -51,7 +53,7 @@ export function ProjectGallery({
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/28 to-transparent opacity-70" />
                 <div className="absolute inset-x-0 bottom-0 p-6">
-                  <div className="font-mono text-xs uppercase tracking-[0.18em] text-electric/80">
+                  <div className="font-mono text-xs uppercase text-electric/80">
                     Project 0{index + 1}
                   </div>
                   <h3 className="mt-3 text-3xl font-semibold text-white">{project.title}</h3>

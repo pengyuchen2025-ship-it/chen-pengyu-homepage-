@@ -14,6 +14,7 @@ export function ImageContestWall({
   return (
     <section id="contest" className="section-pad relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_22%_22%,rgba(139,92,246,.16),transparent_30%),radial-gradient(circle_at_72%_26%,rgba(94,235,255,.14),transparent_32%),radial-gradient(circle_at_54%_78%,rgba(245,158,11,.12),transparent_34%)]" />
+      <div className="section-ghost right-[-9vw] top-[6%]">FUTURE</div>
       <div className="relative mx-auto max-w-7xl">
         <Reveal>
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-[0.95fr_1.05fr]">
@@ -22,11 +23,11 @@ export function ImageContestWall({
               <h2 className="display-title mt-5 text-[clamp(46px,7vw,112px)]">
                 几百个人，
                 <br />
-                同时生成未来。
+                同时<span className="impact-word">生成未来</span>。
               </h2>
             </div>
-            <p className="self-end text-lg leading-8 text-white/62">
-              那段时间，群里不断刷出新的图像、新的风格、新的想法。热情像一条正在加速的瀑布。
+            <p className="body-copy self-end">
+              图像不断刷出。风格、想法、热情，在同一块屏幕里加速。
             </p>
           </div>
         </Reveal>

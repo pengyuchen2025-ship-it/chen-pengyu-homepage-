@@ -19,6 +19,7 @@ export function Ending({
   return (
     <section id="ending" className="section-pad relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_16%,rgba(94,235,255,.13),transparent_34%)]" />
+      <div className="section-ghost left-1/2 top-[7%] -translate-x-1/2">FORWARD</div>
       <div className="relative mx-auto max-w-7xl">
         <Reveal>
           <div className="mx-auto max-w-5xl text-center">
@@ -26,11 +27,10 @@ export function Ending({
             <h2 className="display-title text-[clamp(46px,7vw,116px)]">
               我不可能追上每一次更新。
               <br />
-              但我可以一直向前。
+              但我可以一直<span className="impact-word">向前</span>。
             </h2>
-            <p className="mx-auto mt-8 max-w-3xl text-lg leading-8 text-white/62">
-              AI 迭代得太快了。我知道，我不可能永远追上每一次更新。但也许这个时代真正重要的，
-              不是永远不掉队，而是保持好奇，保持行动，保持创造。做好自己，无限进步。
+            <p className="body-copy mx-auto mt-8 max-w-3xl">
+              不必追上每一次更新。保持好奇，保持行动，保持创造。
             </p>
           </div>
         </Reveal>
@@ -38,14 +38,14 @@ export function Ending({
         <div className="mt-14 flex flex-wrap justify-center gap-4">
           <button
             onClick={() => jumpTo("creation")}
-            className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:scale-[1.03]"
+            className="ghost-button"
           >
             查看我的作品
             <ArrowUpRight size={16} />
           </button>
           <button
             onClick={() => document.getElementById("prompt-generator")?.scrollIntoView({ behavior: "smooth" })}
-            className="inline-flex items-center gap-2 rounded-full border border-white/16 px-6 py-3 text-sm font-semibold text-white/82 transition hover:border-electric/60 hover:text-electric"
+            className="ghost-button"
           >
             <Sparkles size={16} />
             生成我的第一条 Prompt

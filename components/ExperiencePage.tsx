@@ -6,7 +6,6 @@ import { ChatSection } from "@/components/ChatSection";
 import { ChapterNav } from "@/components/ChapterNav";
 import { DigitalForest } from "@/components/DigitalForest";
 import { Ending } from "@/components/Ending";
-import { GaokaoCards } from "@/components/GaokaoCards";
 import { Hero } from "@/components/Hero";
 import { IdentityProgress } from "@/components/IdentityProgress";
 import { ImageContestWall } from "@/components/ImageContestWall";
@@ -21,7 +20,6 @@ import type { JourneyImage } from "@/data/images";
 const sectionIds = [
   "hero",
   "deepseek",
-  "gaokao",
   "galaxy",
   "friend",
   "creation",
@@ -76,7 +74,6 @@ export function ExperiencePage() {
       <main>
         <Hero />
         <PortalSection onOpenImage={setSelectedImage} />
-        <GaokaoCards />
         <ModelGalaxy />
         <ChatSection />
         <ProjectGallery onOpenImage={setSelectedImage} />

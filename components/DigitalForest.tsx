@@ -27,6 +27,7 @@ export function DigitalForest({
   return (
     <section id="forest" className="section-pad relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_42%,rgba(74,222,128,.16),transparent_46%)]" />
+      <div className="section-ghost left-[-5vw] top-[9%] text-moss/10">FOREST</div>
       <div className="relative mx-auto max-w-7xl">
         <Reveal>
           <div className="max-w-4xl">
@@ -34,10 +35,10 @@ export function DigitalForest({
             <h2 className="display-title mt-5 text-[clamp(46px,7vw,112px)]">
               后来，
               <br />
-              我走进了一片森林。
+              我走进了一片<span className="impact-word">森林</span>。
             </h2>
-            <p className="mt-7 max-w-2xl text-lg leading-8 text-white/62">
-              在树林的 IP 训练营里，我每天都能学到新的东西，也能和志同道合、有思想的战友交流。
+            <p className="body-copy mt-7 max-w-2xl">
+              一个人的学习，忽然变成一群人的现场。想法彼此点亮，也彼此推进。
             </p>
           </div>
         </Reveal>
@@ -91,7 +92,7 @@ export function DigitalForest({
           <p className="display-title text-[clamp(42px,6vw,90px)]">
             我第一次感觉到，
             <br />
-            我不是一个人在学 AI。
+            我不是一个人在学 <span className="impact-word">AI</span>。
           </p>
         </Reveal>
       </div>
