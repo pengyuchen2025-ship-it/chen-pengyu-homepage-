@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #050505;
+  --mx: 50vw;
+  --my: 50vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #050505;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #050505;
+  color: rgba(255, 255, 255, 0.92);
+  font-family: Inter, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(94, 235, 255, 0.28);
+  color: white;
+}
+
+.exhibition-shell {
+  position: relative;
+  isolation: isolate;
+}
+
+.section-pad {
+  min-height: 100vh;
+  padding: 120px 7vw;
+}
+
+.eyebrow {
+  font-family: "JetBrains Mono", "SFMono-Regular", monospace;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(94, 235, 255, 0.74);
+  font-size: 12px;
+}
+
+.display-title {
+  font-family: "Space Grotesk", Inter, "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+  font-weight: 850;
+  letter-spacing: 0;
+  line-height: 0.95;
+}
+
+.serif-punch {
+  font-family: "Noto Serif SC", "Songti SC", serif;
+  font-weight: 800;
+}
+
+.glass {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 24px 80px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(20px);
+}
+
+.noise-layer {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  opacity: 0.12;
+  mix-blend-mode: screen;
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(255,255,255,.08) 0 1px, transparent 1px),
+    radial-gradient(circle at 70% 80%, rgba(255,255,255,.06) 0 1px, transparent 1px);
+  background-size: 3px 3px, 4px 4px;
+}
+
+.grid-layer {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  opacity: 0.24;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(circle at var(--mx) var(--my), black, transparent 72%);
+}
+
+.ambient-field {
+  pointer-events: none;
+  position: fixed;
+  inset: -25%;
+  z-index: -3;
+  background:
+    radial-gradient(circle at calc(var(--mx) * 0.7) calc(var(--my) * 0.6), rgba(94, 235, 255, 0.18), transparent 30%),
+    radial-gradient(circle at 78% 18%, rgba(139, 92, 246, 0.16), transparent 28%),
+    radial-gradient(circle at 16% 80%, rgba(245, 158, 11, 0.09), transparent 32%),
+    linear-gradient(120deg, #050505, #0a0a12 38%, #050505 100%);
+  filter: saturate(128%);
+  animation: drift 16s ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+  from {
+    transform: translate3d(-1.5%, -1%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(1.5%, 1%, 0) scale(1.04);
+  }
+}
+
+.scanline {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  opacity: 0.06;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 3px,
+    rgba(255, 255, 255, 0.4) 4px
+  );
+}
+
+.image-shell {
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.image-shell img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.thin-scrollbar::-webkit-scrollbar {
+  height: 5px;
+  width: 5px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+}
+
+@media (max-width: 900px) {
+  .section-pad {
+    padding: 96px 24px;
+  }
+}
